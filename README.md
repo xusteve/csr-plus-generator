@@ -4,15 +4,18 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![ko-fi](https://img.shields.io/badge/Buy%20me%20a%20coffee-ko--fi-ff5e5b)](https://ko-fi.com/csrplus)
 
+**Languages:** [English](README.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
+
+---
+
 A free CSR generation API for developers. Generate a certificate signing request (CSR) and a matching private key with a single `curl` command — **no signup, no API key, no account**. Stop pasting OpenSSL flags from memory; get a standards-compliant CSR for any certificate authority (Let's Encrypt, DigiCert, Sectigo, GlobalSign, or your internal CA) in seconds.
 
 - **Free & unlimited basics** — no registration, no API key, no credit card
 - **Privacy-first** — private keys are generated in memory and destroyed immediately, never stored, never logged
 - **RSA & ECDSA** — 2048/3072/4096-bit RSA or P-256/P-384 ECDSA
 - **Passphrase support** — optionally encrypt the private key (PKCS#8) before it leaves the server
-- **13 languages** — the csr.plus site and docs are available in 13 languages
 
-> ⚠️ **For development and testing.** Like every online CSR service (including oanor), the API generates keys on a server. For production certificates, generate the key offline and keep it on your own hardware. The private key you generate here is not stored anywhere — but production keys belong on your machine.
+> ⚠️ **For development and testing.** Like every online CSR service, the API generates keys on a server. For production certificates, generate the key offline and keep it on your own hardware. The private key you generate here is not stored anywhere — but production keys belong on your machine.
 
 ---
 
@@ -180,4 +183,19 @@ This project is free and open source. If it saves you time, [buy us a coffee](ht
 
 - Website: [csr.plus](https://csr.plus)
 - API docs: [csr.plus/docs/api](https://csr.plus/docs/api)
-- Other tools: SSL checker, CSR decoder, and free SSL expiry monitoring at [csr.plus](https://csr.plus)
+
+---
+
+## All SSL Tools by csr.plus
+
+A complete suite of free, privacy-first SSL/TLS tools — no signup required, available in 13 languages:
+
+| Tool | Description | Link |
+|---|---|---|
+| **CSR Generator** | Generate a Certificate Signing Request and private key in your browser — RSA or ECDSA, SAN support | [csr.plus](https://csr.plus) |
+| **SSL Certificate Checker** | Check any domain's SSL/TLS certificate: issuer, expiry countdown, chain, SANs | [csr.plus/check](https://csr.plus/check) |
+| **CSR & Certificate Decoder** | Decode and inspect any CSR or certificate: subject, key info, extensions | [csr.plus/decoder](https://csr.plus/decoder) |
+| **SSL Expiry Monitor** | 24/7 certificate expiry monitoring with email alerts — never miss a renewal | [csr.plus/monitor](https://csr.plus/monitor) |
+| **CSR Generator API** | Generate CSRs programmatically with one curl call — no signup, no API key | [csr.plus/docs/api](https://csr.plus/docs/api) |
+
+All tools are **free forever**, run **privacy-first** (keys never stored), and are available in **English, 中文, 日本語, Deutsch, Français, Español** and more.
