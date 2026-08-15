@@ -1,0 +1,15 @@
+# Generated CSR/key files
+*.csr
+*.key
+!examples/*.csr
+!examples/*.key
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Misc
+.DS_Store

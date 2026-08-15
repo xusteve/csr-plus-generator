@@ -40,6 +40,16 @@ That's it. You get a CSR and a private key back as JSON, ready to paste into you
 
 ## Examples
 
+Ready-to-run scripts live in [`examples/`](examples/):
+
+| Script | Language | What it does |
+|---|---|---|
+| [`curl.sh`](examples/curl.sh) | Shell | Minimal one-liner example |
+| [`generate_csr.sh`](examples/generate_csr.sh) | Shell (curl + jq) | Generates and saves `.csr` + `.key` files |
+| [`generate_csr.py`](examples/generate_csr.py) | Python | Full CLI with all parameters |
+| [`generate_csr.js`](examples/generate_csr.js) | Node.js (18+) | Full CLI with all parameters |
+| [`verify_csr.sh`](examples/verify_csr.sh) | Shell | Verifies the result with OpenSSL |
+
 ### Shell (curl + jq)
 
 ```bash
